@@ -8,25 +8,20 @@ const PLACEHOLDER = (label: string) => `[[${label}]]`;
 
 const office = {
   street: PLACEHOLDER('Office street address'),
-  city: 'Chicago',
-  region: 'IL',
+  city: PLACEHOLDER('City'),
+  region: 'GA',
   postalCode: PLACEHOLDER('ZIP'),
 };
 
-const phone = PLACEHOLDER('(312) 000-0000');
-const phoneDigits = phone.replace(/\D/g, '');
-
 export const site = {
   /** Public brand (Option B: neutral service brand, provided by the named firm). */
-  brand: 'Chicago Demand Letter',
+  brand: 'Georgia Demand Letter',
   brandTag: 'Attorney Demand Letters',
-  logoMark: 'C',
-  url: 'https://www.chicagodemandletter.com',
+  logoMark: 'G',
+  url: 'https://www.georgiademandletter.com',
 
-  city: 'Chicago',
-  state: 'Illinois',
-  stateAbbr: 'IL',
-  county: 'Cook County',
+  state: 'Georgia',
+  stateAbbr: 'GA',
 
   price: 500,
   priceLabel: '$500',
@@ -42,11 +37,9 @@ export const site = {
     name: 'Willie Reynolds',
     displayName: 'Willie Reynolds, Esq.',
     title: 'Founder and Principal Attorney',
-    admissions: ['Illinois', 'Florida', 'Georgia'],
+    admissions: ['Georgia', 'Florida'],
   },
 
-  phone,
-  phoneHref: `tel:+1${phoneDigits.slice(-10)}`,
   email: PLACEHOLDER('email@example.com'),
 
   office: {
@@ -59,14 +52,14 @@ export const site = {
   },
 
   licenseLookup: {
-    name: 'Illinois ARDC lawyer search',
-    url: 'https://www.iardc.org/Lawyer/Search',
+    name: 'State Bar of Georgia member directory',
+    url: 'https://www.gabar.org/',
   },
 
   /**
-   * Intake form delivery. Create a Formspree form for the Chicago site and put
+   * Intake form delivery. Create a Formspree form for the Georgia site and put
    * its endpoint here (https://formspree.io/f/xxxxxxx). While provider is
-   * 'none', the form shows an "email / call us instead" fallback and sends nothing.
+   * 'none', the form shows an "email us instead" fallback and sends nothing.
    */
   intake: {
     provider: 'none' as 'formspree' | 'none',

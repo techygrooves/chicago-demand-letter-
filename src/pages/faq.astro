@@ -5,8 +5,8 @@ import { faqJsonLd } from '../config/faq-jsonld';
 ---
 
 <Base
-  title="Demand Letter FAQ: Cost, Scope and Process | Chicago Demand Letter"
-  description="Answers about Chicago and Illinois attorney demand letters: what they are, the $500 flat fee, what is included, qualifying disputes, timing and the attorney-client relationship."
+  title="Demand Letter FAQ: Cost, Scope and Process | Georgia Demand Letter"
+  description="Answers about Georgia attorney demand letters: what they are, the $500 flat fee, what is included, qualifying disputes, timing and the attorney-client relationship."
   path="/faq/"
   css={['base.css', 'faq.css', 'page-0374be07.css', 'page-3c6d7991.css']}
   faqScript
@@ -299,9 +299,9 @@ import { faqJsonLd } from '../config/faq-jsonld';
                 </summary>
                 <div class="faq__answer" data-astro-cid-z65bj42f>
                   <p data-astro-cid-z65bj42f>
-                    No. Submitting the form, calling or emailing the firm does not create an attorney-client
-                    relationship. A relationship is formed only if your matter is accepted, a conflict check is
-                    completed and you sign an engagement agreement.
+                    No. Submitting the form, emailing the firm does not create an attorney-client relationship. A
+                    relationship is formed only if your matter is accepted, a conflict check is completed and you sign
+                    an engagement agreement.
                   </p>
                   <p data-astro-cid-z65bj42f>
                     Until then, {site.firm.name} does not represent you. Please do not send confidential or highly sensitive
@@ -319,9 +319,9 @@ import { faqJsonLd } from '../config/faq-jsonld';
                 <div class="faq__answer" data-astro-cid-z65bj42f>
                   <p data-astro-cid-z65bj42f>
                     Not every dispute is a good fit for a fixed-fee demand letter. For example, a matter may be too
-                    complex, too urgent, already in litigation, outside Illinois or in a specialized area of law. If
-                    your matter is not suitable, we will let you know, and you will not be charged for the review of
-                    your request.
+                    complex, too urgent, already in litigation, outside Georgia or in a specialized area of law. If your
+                    matter is not suitable, we will let you know, and you will not be charged for the review of your
+                    request.
                   </p>
                   <p data-astro-cid-z65bj42f>
                     Where appropriate, we may discuss whether {site.firm.name} can help in another way, or you may wish to
@@ -336,7 +336,7 @@ import { faqJsonLd } from '../config/faq-jsonld';
         <aside class="faq-page__aside" aria-labelledby="faq-help-title" data-astro-cid-6kmwghhu>
           <h2 id="faq-help-title" class="faq-page__aside-title" data-astro-cid-6kmwghhu>Still have a question?</h2>
           <p data-astro-cid-6kmwghhu>Contact the office before submitting a request.</p>
-          <p data-astro-cid-6kmwghhu><a href={site.phoneHref} data-astro-cid-6kmwghhu>{site.phone}</a></p>
+
           <p data-astro-cid-6kmwghhu><a href={`mailto:${site.email}`} data-astro-cid-6kmwghhu>{site.email}</a></p>
           <a class="btn faq-page__cta" href="/get-started/" data-astro-cid-6kmwghhu>Start Your Request</a>
         </aside>
@@ -402,10 +402,10 @@ import { faqJsonLd } from '../config/faq-jsonld';
                 promptly.
               </p>
             </li><li data-astro-cid-z3iwkdgc>
-              <h3 data-astro-cid-z3iwkdgc>Illinois matters</h3>
+              <h3 data-astro-cid-z3iwkdgc>Georgia matters</h3>
               <p data-astro-cid-z3iwkdgc>
                 {site.brand} is provided by {site.firm.legalName} through attorney {site.attorney.name}. This service is
-                focused on disputes connected to Chicago and Illinois and is not available nationwide.
+                focused on disputes connected to Georgia and is not available nationwide.
               </p>
             </li>
           </ul>
@@ -486,7 +486,7 @@ import { faqJsonLd } from '../config/faq-jsonld';
             </li>
           </ul>
           <p class="cta-band__phone" data-astro-cid-kokrr3jq>
-            Prefer to talk first? Call <a href={site.phoneHref} data-astro-cid-kokrr3jq>{site.phone}</a>
+            Prefer to ask first? Email <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
         </div>
       </div>

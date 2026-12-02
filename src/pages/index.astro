@@ -4,8 +4,8 @@ import { site } from '../config/site';
 ---
 
 <Base
-  title="Chicago Demand Letter Attorney | $500 Flat Fee | Chicago Demand Letter"
-  description="Attorney-prepared demand letters in Chicago and across Illinois for a $500 flat fee. Attorney Willie Reynolds handles money owed, breach of contract, landlord-tenant and business disputes."
+  title="Georgia Demand Letter Attorney | $500 Flat Fee | Willie Reynolds, Esq."
+  description="Attorney-prepared demand letters across Georgia for a $500 flat fee. Attorney Willie Reynolds handles money owed, breach of contract, landlord-tenant and business disputes."
   path="/"
   css={['base.css', 'home.css', 'disputes-grid.css', 'steps.css', 'faq.css', 'page-0ed161bd.css', 'page-df37a96b.css']}
   faqScript
@@ -14,7 +14,7 @@ import { site } from '../config/site';
     <section class="hero" aria-labelledby="hero-title" data-astro-cid-4qdngvj2>
       <div class="container hero__grid" data-astro-cid-4qdngvj2>
         <div class="hero__copy" data-astro-cid-4qdngvj2>
-          <p class="eyebrow" data-astro-cid-4qdngvj2>Chicago Attorney Demand Letters</p>
+          <p class="eyebrow" data-astro-cid-4qdngvj2>Georgia Attorney Demand Letters</p>
           <h1 id="hero-title" data-astro-cid-4qdngvj2>
             Get an Attorney-Prepared Demand Letter for <span class="hero__price" data-astro-cid-4qdngvj2>
               {site.priceLabel}
@@ -45,19 +45,12 @@ import { site } from '../config/site';
             </a>
             <a href="#contact" class="btn btn--outline btn--lg" data-astro-cid-4qdngvj2>Discuss Your Situation</a>
           </div>
-          <p class="hero__call" data-astro-cid-4qdngvj2>
-            No payment is required to submit a request. Prefer to talk first? Call <a
-              href={site.phoneHref}
-              data-astro-cid-4qdngvj2
-            >
-              {site.phone}
-            </a>
-          </p>
+          <p class="hero__call" data-astro-cid-4qdngvj2>No payment is required to submit a request.</p>
         </div>
         <aside class="offer" aria-labelledby="offer-title" data-astro-cid-4qdngvj2>
           <div class="offer__letterhead" aria-hidden="true" data-astro-cid-4qdngvj2>
             <span class="offer__firm" data-astro-cid-4qdngvj2>{site.firm.shortName}</span>
-            <span class="offer__address" data-astro-cid-4qdngvj2>Chicago, Illinois</span>
+            <span class="offer__address" data-astro-cid-4qdngvj2>{site.state}</span>
           </div>
           <div class="offer__body" data-astro-cid-4qdngvj2>
             <h2 id="offer-title" class="visually-hidden" data-astro-cid-4qdngvj2>What you get</h2>
@@ -659,26 +652,6 @@ import { site } from '../config/site';
                 <path d="M5 12h14M13 6l6 6-6 6"></path>
               </svg>
             </a>
-            <a href={site.phoneHref} class="disputes__cta-phone" data-astro-cid-dlfaes6r>
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path
-                  d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"
-                >
-                </path>
-              </svg>
-              Or call {site.phone}
-            </a>
           </div>
         </div>
       </div>
@@ -740,7 +713,7 @@ import { site } from '../config/site';
                 <div data-astro-cid-m462zeco>
                   <h3 data-astro-cid-m462zeco>Individualized review of your dispute</h3>
                   <p data-astro-cid-m462zeco>
-                    Your facts, the opposing party and your supporting documents are reviewed by an Illinois-licensed
+                    Your facts, the opposing party and your supporting documents are reviewed by an Georgia-licensed
                     attorney before the letter is written.
                   </p>
                 </div>
@@ -1184,10 +1157,10 @@ import { site } from '../config/site';
                 </svg>
               </span>
               <div data-astro-cid-zb3wasy7>
-                <h3 data-astro-cid-zb3wasy7>Focused on Chicago and Illinois</h3>
+                <h3 data-astro-cid-zb3wasy7>Focused on Georgia</h3>
                 <p data-astro-cid-zb3wasy7>
-                  This service is focused on disputes involving Chicago, Cook County and the rest of Illinois, handled
-                  by an Illinois-licensed attorney.
+                  This service is focused on disputes involving communities across Georgia, handled by a
+                  Georgia-licensed attorney.
                 </p>
               </div>
             </li><li class="reason" data-astro-cid-zb3wasy7>
@@ -1447,9 +1420,9 @@ import { site } from '../config/site';
               </summary>
               <div class="faq__answer" data-astro-cid-z65bj42f>
                 <p data-astro-cid-z65bj42f>
-                  No. Submitting the form, calling or emailing the firm does not create an attorney-client relationship.
-                  A relationship is formed only if your matter is accepted, a conflict check is completed and you sign
-                  an engagement agreement.
+                  No. Submitting the form, emailing the firm does not create an attorney-client relationship. A
+                  relationship is formed only if your matter is accepted, a conflict check is completed and you sign an
+                  engagement agreement.
                 </p>
                 <p data-astro-cid-z65bj42f>
                   Until then, {site.firm.name} does not represent you. Please do not send confidential or highly sensitive
@@ -1528,7 +1501,7 @@ import { site } from '../config/site';
             </li>
           </ul>
           <p class="cta-band__phone" data-astro-cid-kokrr3jq>
-            Prefer to talk first? Call <a href={site.phoneHref} data-astro-cid-kokrr3jq>{site.phone}</a>
+            Prefer to ask first? Email <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
         </div>
       </div>
@@ -1540,36 +1513,14 @@ import { site } from '../config/site';
             <p class="eyebrow" data-astro-cid-ytvomcwp>Contact</p>
             <h2 id="contact-title" data-astro-cid-ytvomcwp="true">Discuss your situation</h2>
             <div class="lead" data-astro-cid-ytvomcwp>
-              Not sure whether a demand letter is right for your dispute? Call or email the firm with a brief
-              description of what happened.
+              Not sure whether a demand letter is right for your dispute? Email the firm with a brief description of
+              what happened.
             </div>
           </div>
           <a href="/get-started/" class="btn btn--lg" data-astro-cid-joh4gybl>Get Started — {site.priceLabel}</a>
         </div>
         <ul class="contact-options" role="list" data-astro-cid-a22vb3sl>
           <li class="contact-option" data-astro-cid-a22vb3sl>
-            <span class="contact-option__icon" data-astro-cid-a22vb3sl>
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path
-                  d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"
-                >
-                </path>
-              </svg>
-            </span>
-            <span class="contact-option__label" data-astro-cid-a22vb3sl>Call</span>
-            <a class="contact-option__value" href={site.phoneHref} data-astro-cid-a22vb3sl>{site.phone}</a>
-          </li><li class="contact-option" data-astro-cid-a22vb3sl>
             <span class="contact-option__icon" data-astro-cid-a22vb3sl>
               <svg
                 width="24"

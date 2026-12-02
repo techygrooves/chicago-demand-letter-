@@ -1,11 +1,12 @@
-# Chicago Demand Letter
+# Georgia Demand Letter
 
-Attorney demand letter website for Chicago and Illinois, provided by **The Reynolds Law Firm, PLLC** through
+Attorney demand letter website for Georgia, provided by **The Reynolds Law Firm, PLLC** through
 attorney **Willie Reynolds, Esq.** It is a structural and visual copy of the Florida site (floridademandletter.com),
-with the same design, pages, intake form and disclaimers, adapted for Illinois.
+with the same design, pages, intake form and disclaimers, adapted for Georgia. No phone numbers are shown anywhere;
+visitors reach the firm by email or the intake form.
 
-Branding follows "Option B": a neutral service brand (**Chicago Demand Letter**) that names the providing firm and
-responsible attorney in the header, footer, About page and disclaimer.
+Branding is a neutral service brand (**Georgia Demand Letter**) that names the providing firm and responsible
+attorney in the footer, About page and disclaimer.
 
 ## Stack
 
@@ -40,14 +41,14 @@ editing.
 
 ## Launch checklist
 
-1. **Confirm Mr. Reynolds' Illinois license** on the Illinois ARDC lawyer search. The site states he is licensed in
-   Illinois, Florida and Georgia and names him as the attorney responsible for the site.
-2. **Fill in placeholders** in `src/config/site.ts`: office street address and ZIP, phone, email, firm website.
+1. **Confirm the license link.** The About page and disclaimer state Mr. Reynolds is admitted in Georgia and Florida
+   and link to the State Bar of Georgia (`site.licenseLookup.url`). Point it at the bar's member directory page.
+2. **Fill in placeholders** in `src/config/site.ts`: office street address, city and ZIP, email, firm website.
    `npm run check:launch` lists anything still missing.
 3. **Create a Formspree form** for this site and set `intake.provider: 'formspree'` and `intake.endpoint`. Then send a
-   test request and confirm it arrives. Until then the form sends nothing and offers "email / call us" instead.
+   test request and confirm it arrives. Until then the form sends nothing and offers "email us" instead.
 4. **Confirm the domain** (`site.url` in `site.ts` and `site` in `astro.config.mjs`, currently
-   `https://www.chicagodemandletter.com`).
+   `https://www.georgiademandletter.com`).
 5. **Attorney review.** Mr. Reynolds should read every page, including the adapted biography on the About page and
    the disclaimer, terms and privacy pages, and approve them before the site goes live.
 6. Deploy `dist/` to the host (Hostinger like the Florida site, or Netlify) and point the domain at it.

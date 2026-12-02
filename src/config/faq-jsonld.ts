@@ -96,7 +96,7 @@ export const faqJsonLd = {
       name: 'What if my matter is not suitable for this service?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Not every dispute is a good fit for a fixed-fee demand letter. For example, a matter may be too complex, too urgent, already in litigation, outside Illinois or in a specialized area of law. If your matter is not suitable, we will let you know, and you will not be charged for the review of your request. Where appropriate, we may discuss whether The Reynolds Law Firm can help in another way, or you may wish to consult another attorney. Either way, do not delay in protecting your rights, because legal deadlines may apply.',
+        text: 'Not every dispute is a good fit for a fixed-fee demand letter. For example, a matter may be too complex, too urgent, already in litigation, outside Georgia or in a specialized area of law. If your matter is not suitable, we will let you know, and you will not be charged for the review of your request. Where appropriate, we may discuss whether The Reynolds Law Firm can help in another way, or you may wish to consult another attorney. Either way, do not delay in protecting your rights, because legal deadlines may apply.',
       },
     },
   ],

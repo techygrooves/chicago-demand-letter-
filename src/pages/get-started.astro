@@ -4,7 +4,7 @@ import { site } from '../config/site';
 ---
 
 <Base
-  title="Request a $500 Attorney Demand Letter | Chicago Demand Letter"
+  title="Request a $500 Attorney Demand Letter | Georgia Demand Letter"
   description="Submit a request for a $500 attorney-prepared demand letter. No payment is required to submit, and the attorney reviews suitability before any payment is requested."
   path="/get-started/"
   css={['base.css', 'intake.css', 'page-0374be07.css']}
@@ -28,8 +28,7 @@ import { site } from '../config/site';
             <noscript>
               <div class="intake__noscript" data-astro-cid-5yuwwb5q>
                 <p data-astro-cid-5yuwwb5q>
-                  <strong data-astro-cid-5yuwwb5q>The online request form needs JavaScript.</strong> Please call
-                  <a href={site.phoneHref} data-astro-cid-5yuwwb5q>{site.phone}</a> or email <a
+                  <strong data-astro-cid-5yuwwb5q>The online request form needs JavaScript.</strong> Please email <a
                     href={`mailto:${site.email}`}
                     data-astro-cid-5yuwwb5q
                   >
@@ -229,7 +228,7 @@ import { site } from '../config/site';
                           name="phone"
                           type="tel"
                           maxlength="30"
-                          placeholder="(312) 555-0123"
+                          placeholder="(404) 555-0123"
                           autocomplete="tel"
                           inputmode="tel"
                           aria-required="true"
@@ -251,8 +250,8 @@ import { site } from '../config/site';
                         </span>
                       </label>
                       <p class="field__hint" id="intake-disputeState-hint" data-astro-cid-u3g5rbjv>
-                        This service is focused on Chicago and Illinois. Matters connected to other states may not be
-                        suitable for this service.
+                        This service is focused on Georgia. Matters connected to other states may not be suitable for
+                        this service.
                       </p>
                       <div class="field__control" data-astro-cid-u3g5rbjv>
                         <select
@@ -288,7 +287,7 @@ import { site } from '../config/site';
                             data-astro-cid-u3g5rbjv
                           >
                             Florida
-                          </option><option value="GA" data-astro-cid-u3g5rbjv>Georgia</option><option
+                          </option><option value="GA" selected data-astro-cid-u3g5rbjv>Georgia</option><option
                             value="HI"
                             data-astro-cid-u3g5rbjv
                           >
@@ -705,7 +704,7 @@ import { site } from '../config/site';
                         </span>
                       </label>
                       <p class="field__hint" id="intake-deadlineDetails-hint" data-astro-cid-u3g5rbjv>
-                        Include the date and what it relates to. If a deadline is close, please also call the office.
+                        Include the date and what it relates to. If a deadline is close, please also email the office.
                       </p>
                       <div class="field__control" data-astro-cid-u3g5rbjv>
                         <textarea
@@ -790,10 +789,7 @@ import { site } from '../config/site';
                       Your information has not been lost. Please try again, or contact the office directly.
                     </p>
                     <p class="submit-error__contact" data-astro-cid-5yuwwb5q>
-                      <a href={site.phoneHref} data-astro-cid-5yuwwb5q>{site.phone}</a> · <a
-                        href={`mailto:${site.email}`}
-                        data-astro-cid-5yuwwb5q
-                      >
+                      <a href={`mailto:${site.email}`} data-astro-cid-5yuwwb5q>
                         {site.email}
                       </a>
                     </p>
@@ -903,7 +899,8 @@ import { site } from '../config/site';
                 </ol>
                 <p class="outcome__note" data-astro-cid-5yuwwb5q>
                   Submitting this request does not create an attorney-client relationship. If you have an urgent
-                  deadline, please call <a href={site.phoneHref} data-astro-cid-5yuwwb5q>{site.phone}</a>.
+                  deadline, please email <a href={`mailto:${site.email}`}>{site.email}</a> and mention it in the subject
+                  line.
                 </p>
                 <a href="/" class="btn btn--outline" data-astro-cid-5yuwwb5q>Return to Home</a>
               </section>
@@ -953,26 +950,6 @@ import { site } from '../config/site';
                       <rect x="3" y="5" width="18" height="14" rx="1.5"></rect><path d="m3.5 6 8.5 7 8.5-7"></path>
                     </svg>
                     Email My Request
-                  </a>
-                  <a class="btn btn--outline btn--lg" href={site.phoneHref} data-astro-cid-5yuwwb5q>
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path
-                        d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"
-                      >
-                      </path>
-                    </svg>
-                    Call {site.phone}
                   </a>
                 </div>
                 <p class="outcome__note" data-astro-cid-5yuwwb5q>
@@ -1049,29 +1026,8 @@ import { site } from '../config/site';
             </p>
           </div>
           <div class="request__card request__card--contact" data-astro-cid-w4tek6fz>
-            <h2 class="request__card-title" data-astro-cid-w4tek6fz>Prefer to talk?</h2>
-            <p data-astro-cid-w4tek6fz>
-              <a href={site.phoneHref} data-astro-cid-w4tek6fz>
-                <svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path
-                    d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"
-                  >
-                  </path>
-                </svg>
-                {site.phone}
-              </a>
-            </p>
+            <h2 class="request__card-title" data-astro-cid-w4tek6fz>Have a question?</h2>
+
             <p data-astro-cid-w4tek6fz>
               <a href={`mailto:${site.email}`} data-astro-cid-w4tek6fz>
                 <svg
