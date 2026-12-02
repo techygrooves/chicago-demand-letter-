@@ -1,0 +1,275 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="About Attorney Willie Reynolds | Chicago Demand Letter"
+  description="Chicago Demand Letter is provided by The Reynolds Law Firm, PLLC. Requests are reviewed by attorney Willie Reynolds, licensed in Illinois, Florida and Georgia."
+  path="/about/"
+  css={['base.css', 'page-757f4f7c.css']}
+>
+  <main id="main" tabindex="-1" data-astro-cid-37fxchfa>
+    <section class="page-hero" aria-labelledby="page-title" data-astro-cid-s5hxusys>
+      <div class="container" data-astro-cid-s5hxusys>
+        <p class="eyebrow" data-astro-cid-s5hxusys>About</p>
+        <h1 id="page-title" data-astro-cid-s5hxusys>{site.firm.name} and attorney {site.attorney.name}</h1>
+        <div class="lead" data-astro-cid-s5hxusys>
+          The {site.brand} service on this website is provided by {site.firm.legalName} through its founder and principal
+          attorney, {site.attorney.name}.
+        </div>
+      </div>
+    </section>
+    <section class="section" id="attorney" aria-labelledby="attorney-title" data-astro-cid-2abzcwmb>
+      <div class="container profile" data-astro-cid-2abzcwmb>
+        <figure class="profile__card" data-astro-cid-2abzcwmb>
+          <div class="profile__photo" aria-hidden="true" data-astro-cid-2abzcwmb>
+            <span data-astro-cid-2abzcwmb>WR</span>
+          </div>
+          <figcaption data-astro-cid-2abzcwmb>
+            <span class="profile__name" data-astro-cid-2abzcwmb>{site.attorney.name}</span>
+            <span class="profile__role" data-astro-cid-2abzcwmb>{site.attorney.title}, {site.firm.legalName}</span>
+          </figcaption>
+        </figure>
+        <div class="profile__copy" data-astro-cid-2abzcwmb>
+          <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+            <p class="eyebrow" data-astro-cid-ytvomcwp>About the Attorney</p>
+            <h2 id="attorney-title" data-astro-cid-ytvomcwp="true">{site.attorney.name}</h2>
+            <div class="lead" data-astro-cid-ytvomcwp>
+              {site.attorney.displayName} is the founder and principal attorney of {site.firm.legalName} and the attorney
+              responsible for the {site.brand} service.
+            </div>
+          </div>
+          <div class="stack profile__text" data-astro-cid-2abzcwmb>
+            <p data-astro-cid-2abzcwmb>
+              {site.attorney.name} founded {site.firm.legalName} to protect the rights of individuals and families who have
+              been harmed by the negligence or wrongdoing of others. He brings a client-focused approach to every matter,
+              combining legal skill, strategic advocacy and a commitment to meaningful results.
+            </p>
+            <p data-astro-cid-2abzcwmb>
+              He takes pride in clear guidance and responsive communication, and in presenting his clients’ positions
+              firmly, both in negotiation and, when necessary, in the courtroom. His background in criminology and
+              psychology gives him a practical perspective on human behavior and liability, which helps him explain to
+              the other side why a claim deserves to be taken seriously.
+            </p>
+            <p data-astro-cid-2abzcwmb>
+              Requests submitted through this website are reviewed by attorney {site.attorney.name}. If a matter is
+              accepted for the {site.brand} service, the work is performed by {site.firm.legalName} under a written engagement
+              agreement that defines the scope of the representation.
+            </p>
+          </div>
+          <dl class="profile__facts" data-astro-cid-2abzcwmb>
+            <div data-astro-cid-2abzcwmb>
+              <dt data-astro-cid-2abzcwmb>Firm</dt>
+              <dd data-astro-cid-2abzcwmb>{site.firm.legalName}</dd>
+            </div>
+            <div data-astro-cid-2abzcwmb>
+              <dt data-astro-cid-2abzcwmb>Bar admissions</dt>
+              <dd data-astro-cid-2abzcwmb>{site.attorney.admissions.join(', ')}</dd>
+            </div>
+            <div data-astro-cid-2abzcwmb>
+              <dt data-astro-cid-2abzcwmb>Office</dt>
+              <dd data-astro-cid-2abzcwmb>
+                <a href={site.office.mapsUrl} target="_blank" rel="noopener" data-astro-cid-2abzcwmb>
+                  {site.office.full}
+                  <span class="visually-hidden" data-astro-cid-2abzcwmb>(opens Google Maps in a new tab)</span>
+                </a>
+              </dd>
+            </div>
+            <div data-astro-cid-2abzcwmb>
+              <dt data-astro-cid-2abzcwmb>Phone</dt>
+              <dd data-astro-cid-2abzcwmb><a href={site.phoneHref} data-astro-cid-2abzcwmb>{site.phone}</a></dd>
+            </div>
+            <div data-astro-cid-2abzcwmb>
+              <dt data-astro-cid-2abzcwmb>Email</dt>
+              <dd data-astro-cid-2abzcwmb><a href={`mailto:${site.email}`} data-astro-cid-2abzcwmb>{site.email}</a></dd>
+            </div>
+            <div data-astro-cid-2abzcwmb>
+              <dt data-astro-cid-2abzcwmb>Firm website</dt>
+              <dd data-astro-cid-2abzcwmb>
+                <a href={site.firm.website} target="_blank" rel="noopener" data-astro-cid-2abzcwmb>
+                  {site.firm.website.replace(/^https?:\/\//, '')}
+                  <span class="visually-hidden" data-astro-cid-2abzcwmb>(opens in a new tab)</span>
+                </a>
+              </dd>
+            </div>
+          </dl>
+          <p class="profile__verify" data-astro-cid-2abzcwmb>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"></path><path d="m9 12 2 2 4-4">
+              </path>
+            </svg>
+            <span data-astro-cid-2abzcwmb>
+              The license status of any Illinois attorney can be checked through
+              <a href={site.licenseLookup.url} target="_blank" rel="noopener" data-astro-cid-2abzcwmb>
+                the Illinois ARDC lawyer search<span class="visually-hidden" data-astro-cid-2abzcwmb>
+                  (opens in a new tab)
+                </span>
+              </a>.
+            </span>
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--stone" aria-label="Important information">
+      <div class="container">
+        <aside
+          class="notice"
+          id="important-information"
+          aria-labelledby="important-information-title"
+          data-astro-cid-z3iwkdgc
+        >
+          <h2 class="notice__title" id="important-information-title" data-astro-cid-z3iwkdgc>
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M12 4v16M7 20h10M5 7h14"></path><path d="m5 7-2.5 6a2.5 2.5 0 0 0 5 0z"></path><path
+                d="m19 7-2.5 6a2.5 2.5 0 0 0 5 0z"
+              >
+              </path>
+            </svg> Important information about this service
+          </h2>
+          <ul class="notice__list" role="list" data-astro-cid-z3iwkdgc>
+            <li data-astro-cid-z3iwkdgc>
+              <h3 data-astro-cid-z3iwkdgc>Results are not guaranteed</h3>
+              <p data-astro-cid-z3iwkdgc>
+                No attorney can guarantee how another party will respond to a demand letter or that a dispute will be
+                resolved.
+              </p>
+            </li><li data-astro-cid-z3iwkdgc>
+              <h3 data-astro-cid-z3iwkdgc>Litigation is not automatically included</h3>
+              <p data-astro-cid-z3iwkdgc>
+                The {site.priceLabel} fee covers one demand letter. Lawsuits, court proceedings, settlement negotiations
+                and other work require a separate engagement.
+              </p>
+            </li><li data-astro-cid-z3iwkdgc>
+              <h3 data-astro-cid-z3iwkdgc>The engagement agreement governs the scope</h3>
+              <p data-astro-cid-z3iwkdgc>
+                If your matter is accepted, the scope of the representation is defined by the written engagement
+                agreement you sign.
+              </p>
+            </li><li data-astro-cid-z3iwkdgc>
+              <h3 data-astro-cid-z3iwkdgc>An inquiry does not create an attorney-client relationship</h3>
+              <p data-astro-cid-z3iwkdgc>
+                Submitting a request or contacting the firm does not make {site.firm.name} your attorney. Representation
+                begins only after acceptance, a conflict check and a signed engagement agreement.
+              </p>
+            </li><li data-astro-cid-z3iwkdgc>
+              <h3 data-astro-cid-z3iwkdgc>Legal deadlines still apply</h3>
+              <p data-astro-cid-z3iwkdgc>
+                Sending a demand letter does not stop, pause or extend a statute of limitations or any other legal
+                deadline. If a deadline may be approaching, tell us right away and consider seeking legal advice
+                promptly.
+              </p>
+            </li><li data-astro-cid-z3iwkdgc>
+              <h3 data-astro-cid-z3iwkdgc>Illinois matters</h3>
+              <p data-astro-cid-z3iwkdgc>
+                {site.brand} is provided by {site.firm.legalName} through attorney {site.attorney.name}. This service is
+                focused on disputes connected to Chicago and Illinois and is not available nationwide.
+              </p>
+            </li>
+          </ul>
+          <p class="notice__footer" data-astro-cid-z3iwkdgc>
+            This website is an advertisement for legal services. The hiring of a lawyer is an important decision that
+            should not be based solely upon advertisements. Before you decide, ask us to send you free written
+            information about our qualifications and experience. <a href="/disclaimer/" data-astro-cid-z3iwkdgc>
+              Read the full legal disclaimer
+            </a>.
+          </p>
+        </aside>
+      </div>
+    </section>
+    <section class="section section--navy cta-band" aria-labelledby="cta-band-title" data-astro-cid-kokrr3jq>
+      <div class="container cta-band__inner" data-astro-cid-kokrr3jq>
+        <div class="cta-band__copy" data-astro-cid-kokrr3jq>
+          <p class="eyebrow" data-astro-cid-kokrr3jq>{site.priceLabel} flat fee</p>
+          <h2 id="cta-band-title" data-astro-cid-kokrr3jq>Start Your Demand Letter Request</h2>
+          <p class="lead" data-astro-cid-kokrr3jq>
+            Tell us about your dispute. The attorney will review whether your matter is suitable for the {
+              site.priceLabel
+            } fixed-fee service before any payment is requested.
+          </p>
+        </div>
+        <div class="cta-band__actions" data-astro-cid-kokrr3jq>
+          <div class="btn-row" data-astro-cid-kokrr3jq>
+            <a href="/get-started/" class="btn btn--accent btn--lg" data-astro-cid-kokrr3jq>
+              Start Your Demand Letter Request <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="/contact/" class="btn btn--outline btn--lg" data-astro-cid-kokrr3jq>Discuss Your Situation</a>
+          </div>
+          <ul class="cta-band__assurances" role="list" data-astro-cid-kokrr3jq>
+            <li data-astro-cid-kokrr3jq>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+              </svg> No payment is required to submit a request.
+            </li>
+            <li data-astro-cid-kokrr3jq>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3">
+                </path><path d="M12 14.5v2.5"></path>
+              </svg> Secure Payment Following Case Acceptance
+            </li>
+          </ul>
+          <p class="cta-band__phone" data-astro-cid-kokrr3jq>
+            Prefer to talk first? Call <a href={site.phoneHref} data-astro-cid-kokrr3jq>{site.phone}</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>

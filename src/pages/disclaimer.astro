@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="Legal Disclaimer | Chicago Demand Letter"
+  description="Legal disclaimer, attorney advertising notice and jurisdiction information for the Chicago Demand Letter service."
+  path="/disclaimer/"
+  css={['base.css', 'page-0374be07.css']}
+>
+  <main id="main" tabindex="-1" data-astro-cid-37fxchfa>
+    <section class="page-hero" aria-labelledby="page-title" data-astro-cid-s5hxusys>
+      <div class="container" data-astro-cid-s5hxusys>
+        <h1 id="page-title" data-astro-cid-s5hxusys>Legal Disclaimer</h1>
+        <div class="lead" data-astro-cid-s5hxusys></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="prose">
+          <h2>Attorney advertising</h2>
+          <p>
+            This website is an advertisement for legal services. The hiring of a lawyer is an important decision that
+            should not be based solely upon advertisements. Before you decide, ask us to send you free written
+            information about our qualifications and experience.
+          </p>
+          <h2>No legal advice</h2>
+          <p>
+            The information on this website is general information only. It is not legal advice and should not be relied
+            on as a substitute for advice about your specific situation.
+          </p>
+          <h2>No attorney-client relationship</h2>
+          <p>
+            Visiting this website, submitting an inquiry, or calling or emailing {site.firm.name} does not create an attorney-client
+            relationship. An attorney-client relationship is formed only if {site.firm.name} accepts your matter, completes
+            a conflict check and you sign a written engagement agreement. Until then, please do not send confidential or
+            highly sensitive information.
+          </p>
+          <h2>Scope of representation</h2>
+          <p>
+            The {site.priceLabel} service covers one attorney-prepared demand letter. It does not automatically include litigation,
+            court proceedings, settlement negotiations, additional letters or extensive investigation. If your matter is
+            accepted, the scope of the representation is governed by the engagement agreement you sign.
+          </p>
+          <h2>No guarantee of results</h2>
+          <p>
+            Results are not guaranteed. Past results do not guarantee a similar outcome in any other matter. A demand
+            letter does not guarantee that the other party will pay, respond or resolve the dispute, and it does not
+            prevent anyone from filing a lawsuit.
+          </p>
+          <h2>Legal deadlines</h2>
+          <p>
+            Sending a demand letter does not stop, pause or extend a statute of limitations or any other legal deadline.
+            Some claims also have specific notice requirements, and this service does not guarantee that any such
+            requirement is satisfied. If you believe a deadline may apply to your matter, seek legal advice promptly.
+          </p>
+          <h2>Jurisdiction</h2>
+          <p>
+            {site.brand} is a demand letter service provided by {site.firm.legalName}, {site.office.full}, through
+            attorney {site.attorney.name}, who is the attorney responsible for this website. Mr. Reynolds is licensed in
+            Illinois, Florida and Georgia. This service is focused on disputes connected to Chicago and Illinois and is
+            not available for every matter or in every jurisdiction. Information on this website relates to Illinois
+            unless otherwise stated. The license status of any Illinois attorney can be checked through
+            <a href={site.licenseLookup.url} target="_blank" rel="noopener">the Illinois ARDC lawyer search</a>.
+          </p>
+          <h2>Related policies</h2>
+          <p>
+            See this website’s <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Use</a>. More
+            information about the firm is available at <a href={site.firm.website}>
+              {site.firm.website.replace(/^https?:\/\//, '')}
+            </a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
