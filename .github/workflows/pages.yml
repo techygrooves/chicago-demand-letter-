@@ -2,7 +2,7 @@ name: Deploy preview to GitHub Pages
 
 on:
   push:
-    branches: [main, claude/festive-edison-l0tq38]
+    branches: [main, claude/georgia-demand-letter]
   workflow_dispatch:
 
 permissions:
