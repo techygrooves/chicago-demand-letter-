@@ -1,0 +1,1632 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="Chicago Demand Letter Attorney | $500 Flat Fee | Chicago Demand Letter"
+  description="Attorney-prepared demand letters in Chicago and across Illinois for a $500 flat fee. Attorney Willie Reynolds handles money owed, breach of contract, landlord-tenant and business disputes."
+  path="/"
+  css={['base.css', 'home.css', 'disputes-grid.css', 'steps.css', 'faq.css', 'page-0ed161bd.css', 'page-df37a96b.css']}
+  faqScript
+>
+  <main id="main" tabindex="-1" data-astro-cid-37fxchfa>
+    <section class="hero" aria-labelledby="hero-title" data-astro-cid-4qdngvj2>
+      <div class="container hero__grid" data-astro-cid-4qdngvj2>
+        <div class="hero__copy" data-astro-cid-4qdngvj2>
+          <p class="eyebrow" data-astro-cid-4qdngvj2>Chicago Attorney Demand Letters</p>
+          <h1 id="hero-title" data-astro-cid-4qdngvj2>
+            Get an Attorney-Prepared Demand Letter for <span class="hero__price" data-astro-cid-4qdngvj2>
+              {site.priceLabel}
+            </span>
+          </h1>
+          <p class="lead" data-astro-cid-4qdngvj2>
+            Whether you’re dealing with unpaid money, a broken agreement, property damage, or another civil dispute,
+            attorney {site.attorney.name} can help you take a professional first step toward resolution.
+          </p>
+          <div class="btn-row hero__actions" data-astro-cid-4qdngvj2>
+            <a href="/get-started/" class="btn btn--lg" data-astro-cid-4qdngvj2>
+              Get Started — {site.priceLabel}
+              <svg
+                class="btn__arrow"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--outline btn--lg" data-astro-cid-4qdngvj2>Discuss Your Situation</a>
+          </div>
+          <p class="hero__call" data-astro-cid-4qdngvj2>
+            No payment is required to submit a request. Prefer to talk first? Call <a
+              href={site.phoneHref}
+              data-astro-cid-4qdngvj2
+            >
+              {site.phone}
+            </a>
+          </p>
+        </div>
+        <aside class="offer" aria-labelledby="offer-title" data-astro-cid-4qdngvj2>
+          <div class="offer__letterhead" aria-hidden="true" data-astro-cid-4qdngvj2>
+            <span class="offer__firm" data-astro-cid-4qdngvj2>{site.firm.shortName}</span>
+            <span class="offer__address" data-astro-cid-4qdngvj2>Chicago, Illinois</span>
+          </div>
+          <div class="offer__body" data-astro-cid-4qdngvj2>
+            <h2 id="offer-title" class="visually-hidden" data-astro-cid-4qdngvj2>What you get</h2>
+            <p class="offer__price" data-astro-cid-4qdngvj2>
+              <span class="offer__amount" data-astro-cid-4qdngvj2>{site.priceLabel}</span>
+              <span class="offer__label" data-astro-cid-4qdngvj2>Flat fee · No hourly billing</span>
+            </p>
+            <ul class="offer__list" role="list" data-astro-cid-4qdngvj2>
+              <li data-astro-cid-4qdngvj2>
+                <span class="offer__check" data-astro-cid-4qdngvj2>
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                  </svg>
+                </span> Attorney-prepared demand letter
+              </li><li data-astro-cid-4qdngvj2>
+                <span class="offer__check" data-astro-cid-4qdngvj2>
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                  </svg>
+                </span> Individualized to your dispute
+              </li><li data-astro-cid-4qdngvj2>
+                <span class="offer__check" data-astro-cid-4qdngvj2>
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                  </svg>
+                </span> Professional {site.firm.shortName} letterhead
+              </li>
+            </ul>
+            <p class="offer__note" data-astro-cid-4qdngvj2>Suitability is reviewed before any payment is requested.</p>
+          </div>
+          <div class="offer__sign" aria-hidden="true" data-astro-cid-4qdngvj2>
+            <span class="offer__signature" data-astro-cid-4qdngvj2>{site.attorney.name}</span>
+            <span class="offer__title" data-astro-cid-4qdngvj2>Attorney at Law</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section class="section" id="why" aria-labelledby="why-title" data-astro-cid-t5vfldvk>
+      <div class="container" data-astro-cid-t5vfldvk>
+        <div class="why__intro" data-astro-cid-t5vfldvk>
+          <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+            <p class="eyebrow" data-astro-cid-ytvomcwp>Why It Matters</p>
+            <h2 id="why-title" data-astro-cid-ytvomcwp="true">A demand letter puts your dispute on the record</h2>
+          </div>
+          <div class="why__lead stack" data-astro-cid-t5vfldvk>
+            <p class="lead" data-astro-cid-t5vfldvk>
+              A demand letter is a formal written notice to the person or business you are in a dispute with. When it
+              comes from an attorney, it shows that you are serious about your claim and prepared to protect your
+              rights.
+            </p>
+            <p class="muted" data-astro-cid-t5vfldvk>
+              Some disputes are resolved once the other side understands your position and the potential consequences of
+              ignoring it. A demand letter can be a practical, cost-effective first step before considering litigation.
+            </p>
+          </div>
+        </div>
+        <ol class="purposes reveal" role="list" data-astro-cid-t5vfldvk>
+          <li class="purpose" data-astro-cid-t5vfldvk>
+            <span class="purpose__num" aria-hidden="true" data-astro-cid-t5vfldvk>01</span>
+            <h3 data-astro-cid-t5vfldvk>Communicates your position</h3>
+            <p data-astro-cid-t5vfldvk>
+              The letter lays out the relevant facts, what went wrong and why you believe you are owed a remedy, in
+              clear and professional terms.
+            </p>
+          </li><li class="purpose" data-astro-cid-t5vfldvk>
+            <span class="purpose__num" aria-hidden="true" data-astro-cid-t5vfldvk>02</span>
+            <h3 data-astro-cid-t5vfldvk>Requests a specific resolution</h3>
+            <p data-astro-cid-t5vfldvk>
+              It states exactly what you want, whether payment, repair, a refund or performance under an agreement.
+            </p>
+          </li><li class="purpose" data-astro-cid-t5vfldvk>
+            <span class="purpose__num" aria-hidden="true" data-astro-cid-t5vfldvk>03</span>
+            <h3 data-astro-cid-t5vfldvk>Creates an opportunity to resolve it</h3>
+            <p data-astro-cid-t5vfldvk>
+              A formal demand gives the other party a chance to resolve the dispute and may help you avoid immediately
+              filing a lawsuit.
+            </p>
+          </li>
+        </ol>
+        <div
+          class="compare reveal"
+          role="table"
+          aria-label="Writing your own letter compared with an attorney-prepared demand letter"
+          data-astro-cid-t5vfldvk
+        >
+          <div class="compare__row compare__row--head" role="row" data-astro-cid-t5vfldvk>
+            <span role="columnheader" data-astro-cid-t5vfldvk>Writing it yourself</span>
+            <span role="columnheader" data-astro-cid-t5vfldvk>Attorney-prepared demand letter</span>
+          </div>
+          <div class="compare__row" role="row" data-astro-cid-t5vfldvk>
+            <span role="cell" class="compare__diy" data-astro-cid-t5vfldvk>
+              Written from your perspective, often with emotion
+            </span>
+            <span role="cell" class="compare__attorney" data-astro-cid-t5vfldvk>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+              </svg> Measured, professional tone focused on the facts
+            </span>
+          </div><div class="compare__row" role="row" data-astro-cid-t5vfldvk>
+            <span role="cell" class="compare__diy" data-astro-cid-t5vfldvk>Easy for the recipient to set aside</span>
+            <span role="cell" class="compare__attorney" data-astro-cid-t5vfldvk>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+              </svg> Issued on professional law firm letterhead
+            </span>
+          </div><div class="compare__row" role="row" data-astro-cid-t5vfldvk>
+            <span role="cell" class="compare__diy" data-astro-cid-t5vfldvk>
+              Vague requests and open-ended timelines
+            </span>
+            <span role="cell" class="compare__attorney" data-astro-cid-t5vfldvk>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+              </svg> A clear statement of your requested resolution
+            </span>
+          </div><div class="compare__row" role="row" data-astro-cid-t5vfldvk>
+            <span role="cell" class="compare__diy" data-astro-cid-t5vfldvk>May overstate or omit important points</span>
+            <span role="cell" class="compare__attorney" data-astro-cid-t5vfldvk>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+              </svg> Prepared with an attorney’s review of your facts and documents
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="section disputes-section section--stone"
+      id="disputes"
+      aria-labelledby="disputes-title"
+      data-astro-cid-dlfaes6r
+    >
+      <div class="container" data-astro-cid-dlfaes6r>
+        <div class="disputes__head" data-astro-cid-dlfaes6r>
+          <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+            <p class="eyebrow" data-astro-cid-ytvomcwp>Types of Disputes</p>
+            <h2 id="disputes-title" data-astro-cid-ytvomcwp="true">Types of Disputes We Handle</h2>
+            <div class="lead" data-astro-cid-ytvomcwp>
+              {site.firm.name} prepares demand letters across a wide range of civil disputes. The fee is {
+                site.priceLabel
+              }
+              for one suitable demand letter, subject to attorney review and acceptance.
+            </div>
+          </div>
+          <p class="disputes__assessment" data-astro-cid-dlfaes6r>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <circle cx="12" cy="12" r="8.5"></circle><path d="M12 11v5.5"></path><path d="M12 7.6v.4"></path>
+            </svg>
+            <span data-astro-cid-dlfaes6r>
+              <strong data-astro-cid-dlfaes6r>All matters are subject to attorney assessment.</strong> The categories below
+              are examples, not a guarantee that a particular matter qualifies.
+            </span>
+          </p>
+        </div>
+        <ul class="disputes reveal" role="list" data-astro-cid-dlfaes6r>
+          <li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="2.5" y="6" width="19" height="12" rx="1.5"></rect><circle cx="12" cy="12" r="2.6">
+                  </circle><path d="M6 9.5v5M18 9.5v5"></path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>01</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Unpaid Debts and Outstanding Payments</h3>
+            <p data-astro-cid-dlfaes6r>Unpaid invoices, personal loans, overdue payments and money owed.</p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M14 3H6v18h12V7z"></path><path d="M14 3v4h4"></path><path d="M9 13h6M9 17h3"></path><path
+                    d="m14.5 16.5 1 1 2-2"
+                  >
+                  </path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>02</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Breach of Contract</h3>
+            <p data-astro-cid-dlfaes6r>
+              Broken agreements, unfulfilled contractual obligations and disputes over contract terms.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="8" cy="15" r="4.5"></circle><path d="m11.2 11.8 8.3-8.3"></path><path
+                    d="m16.5 6.5 2.5 2.5M14 9l2 2"
+                  >
+                  </path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>03</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Landlord-Tenant Disputes</h3>
+            <p data-astro-cid-dlfaes6r>
+              Security deposits, lease disagreements, property damage and other suitable rental disputes.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M3 11.5 12 4l9 7.5"></path><path d="M5.5 9.5V20h13V9.5"></path><path d="M10 20v-5.5h4V20">
+                  </path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>04</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Property and Real Estate Disputes</h3>
+            <p data-astro-cid-dlfaes6r>
+              Property damage, boundary disagreements, contractor issues and other appropriate civil property claims.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M3 4h2.5l2.2 10.5h10.1L20 7.5H6.4"></path><circle cx="9.5" cy="19" r="1.4"></circle><circle
+                    cx="17"
+                    cy="19"
+                    r="1.4"
+                  >
+                  </circle>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>05</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Consumer Complaints</h3>
+            <p data-astro-cid-dlfaes6r>
+              Defective goods, refund disputes, unfair billing and failures to deliver promised services.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 21V5.5L13 3v18"></path><path d="M13 9h7v12"></path><path
+                    d="M7.5 8h2M7.5 11.5h2M7.5 15h2M16 12.5h1.5M16 16h1.5"
+                  >
+                  </path><path d="M2.5 21h19"></path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>06</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Business and Commercial Disputes</h3>
+            <p data-astro-cid-dlfaes6r>
+              Vendor disagreements, unpaid business invoices, service contract breaches and payment disagreements.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.3-.4-.4-2.3z"
+                  >
+                  </path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>07</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Contractor and Construction Disputes</h3>
+            <p data-astro-cid-dlfaes6r>
+              Incomplete work, defective workmanship, payment issues and alleged failures to perform.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="3" y="7" width="18" height="13" rx="1.5"></rect><path d="M9 7V5h6v2"></path><path
+                    d="M3 12.5h18"
+                  >
+                  </path><path d="M11 12.5v1.5h2v-1.5"></path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>08</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Employment-Related Civil Claims</h3>
+            <p data-astro-cid-dlfaes6r>
+              Unpaid compensation, contractual payment disputes and other suitable pre-litigation matters, subject to
+              legal review.
+            </p>
+          </li><li class="dispute" data-astro-cid-dlfaes6r>
+            <div class="dispute__top" data-astro-cid-dlfaes6r>
+              <span class="dispute__icon" data-astro-cid-dlfaes6r>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"></path><path
+                    d="m9 12 2 2 4-4"
+                  >
+                  </path>
+                </svg>
+              </span>
+              <span class="dispute__num" aria-hidden="true" data-astro-cid-dlfaes6r>09</span>
+            </div>
+            <h3 data-astro-cid-dlfaes6r>Insurance and Reimbursement Disputes</h3>
+            <p data-astro-cid-dlfaes6r>
+              Disputed payments, reimbursement requests and appropriate insurance-related demands.
+            </p>
+          </li>
+          <li class="dispute dispute--other" data-astro-cid-dlfaes6r>
+            <span class="dispute__icon" data-astro-cid-dlfaes6r>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M12 4v16M7 20h10M5 7h14"></path><path d="m5 7-2.5 6a2.5 2.5 0 0 0 5 0z"></path><path
+                  d="m19 7-2.5 6a2.5 2.5 0 0 0 5 0z"
+                >
+                </path>
+              </svg>
+            </span>
+            <div data-astro-cid-dlfaes6r>
+              <h3 data-astro-cid-dlfaes6r>Other Civil Disputes</h3>
+              <p data-astro-cid-dlfaes6r>
+                Suitable civil matters not specifically listed above. Tell us what happened and the attorney will assess
+                whether a demand letter is an appropriate next step.
+              </p>
+            </div>
+          </li>
+        </ul>
+        <aside class="disputes__notice" aria-labelledby="disputes-notice-title" data-astro-cid-dlfaes6r>
+          <h3 id="disputes-notice-title" class="disputes__notice-title" data-astro-cid-dlfaes6r>Please note</h3>
+          <ul role="list" data-astro-cid-dlfaes6r>
+            <li data-astro-cid-dlfaes6r>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M6 12h12"></path>
+              </svg>
+              <span data-astro-cid-dlfaes6r>
+                The categories above are examples of potential matters, not a promise that every dispute qualifies.
+              </span>
+            </li><li data-astro-cid-dlfaes6r>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M6 12h12"></path>
+              </svg>
+              <span data-astro-cid-dlfaes6r>
+                This service does not guarantee that any statutory notice or legally required pre-suit procedure is
+                satisfied.
+              </span>
+            </li><li data-astro-cid-dlfaes6r>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M6 12h12"></path>
+              </svg>
+              <span data-astro-cid-dlfaes6r>
+                Criminal defense, contested litigation and specialized claims are not included in the {site.priceLabel} fee.
+              </span>
+            </li>
+          </ul>
+        </aside>
+        <div class="disputes__cta" data-astro-cid-dlfaes6r>
+          <div class="disputes__cta-copy" data-astro-cid-dlfaes6r>
+            <h3 class="disputes__cta-title" data-astro-cid-dlfaes6r>
+              Don’t See Your Dispute Listed? Tell Us About Your Situation.
+            </h3>
+            <p data-astro-cid-dlfaes6r>
+              Many civil disputes may be suitable for a demand letter. Share the details and the attorney will assess
+              whether your matter is a fit. No payment is required to submit a request.
+            </p>
+          </div>
+          <div class="disputes__cta-actions" data-astro-cid-dlfaes6r>
+            <a href="/get-started/" class="btn btn--accent btn--lg" data-astro-cid-dlfaes6r>
+              Tell Us About Your Situation
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href={site.phoneHref} class="disputes__cta-phone" data-astro-cid-dlfaes6r>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"
+                >
+                </path>
+              </svg>
+              Or call {site.phone}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="included" aria-labelledby="included-title" data-astro-cid-m462zeco>
+      <div class="container" data-astro-cid-m462zeco>
+        <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+          <p class="eyebrow" data-astro-cid-ytvomcwp>Transparent Pricing</p>
+          <h2 id="included-title" data-astro-cid-ytvomcwp="true">What’s included for {site.priceLabel}</h2>
+          <div class="lead" data-astro-cid-ytvomcwp>
+            One fixed fee for a clearly defined service. Your matter is reviewed for suitability before any payment is
+            requested.
+          </div>
+        </div>
+        <div class="included reveal" data-astro-cid-m462zeco>
+          <div class="included__main" data-astro-cid-m462zeco>
+            <ul class="included__grid" role="list" data-astro-cid-m462zeco>
+              <li class="included__item" data-astro-cid-m462zeco>
+                <span class="included__icon" data-astro-cid-m462zeco>
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M6 3h12v18H6z"></path><path d="M9 7h6"></path><path d="M9 11h6M9 14h6M9 17h3.5"></path>
+                  </svg>
+                </span>
+                <div data-astro-cid-m462zeco>
+                  <h3 data-astro-cid-m462zeco>One attorney-prepared demand letter</h3>
+                  <p data-astro-cid-m462zeco>
+                    A single demand letter prepared by an attorney for your matter, written to communicate your position
+                    clearly and professionally.
+                  </p>
+                </div>
+              </li><li class="included__item" data-astro-cid-m462zeco>
+                <span class="included__icon" data-astro-cid-m462zeco>
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <circle cx="11" cy="11" r="6.5"></circle><path d="m20 20-4.4-4.4"></path>
+                  </svg>
+                </span>
+                <div data-astro-cid-m462zeco>
+                  <h3 data-astro-cid-m462zeco>Individualized review of your dispute</h3>
+                  <p data-astro-cid-m462zeco>
+                    Your facts, the opposing party and your supporting documents are reviewed by an Illinois-licensed
+                    attorney before the letter is written.
+                  </p>
+                </div>
+              </li><li class="included__item" data-astro-cid-m462zeco>
+                <span class="included__icon" data-astro-cid-m462zeco>
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M14 3H6v18h12V7z"></path><path d="M14 3v4h4"></path><path d="M9 12h6M9 16h6"></path>
+                  </svg>
+                </span>
+                <div data-astro-cid-m462zeco>
+                  <h3 data-astro-cid-m462zeco>Professional {site.firm.shortName} letterhead</h3>
+                  <p data-astro-cid-m462zeco>
+                    The letter is issued on {site.firm.shortName} letterhead, showing the other party that you have legal
+                    representation.
+                  </p>
+                </div>
+              </li><li class="included__item" data-astro-cid-m462zeco>
+                <span class="included__icon" data-astro-cid-m462zeco>
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4.5"></circle><circle
+                      cx="12"
+                      cy="12"
+                      r="0.8"
+                    >
+                    </circle>
+                  </svg>
+                </span>
+                <div data-astro-cid-m462zeco>
+                  <h3 data-astro-cid-m462zeco>Clear statement of your requested resolution</h3>
+                  <p data-astro-cid-m462zeco>
+                    The letter states what you are asking for, whether payment, a refund, repairs or performance under
+                    an agreement.
+                  </p>
+                </div>
+              </li>
+            </ul>
+            <div class="separate" data-astro-cid-m462zeco>
+              <div class="separate__copy" data-astro-cid-m462zeco>
+                <h3 class="separate__title" data-astro-cid-m462zeco>May require a separate engagement</h3>
+                <ul class="separate__list" role="list" data-astro-cid-m462zeco>
+                  <li data-astro-cid-m462zeco>Litigation</li><li data-astro-cid-m462zeco>Settlement negotiations</li><li
+                    data-astro-cid-m462zeco
+                  >
+                    Additional letters
+                  </li><li data-astro-cid-m462zeco>Extensive investigation</li>
+                </ul>
+              </div>
+              <a href="/pricing/#scope" class="separate__link" data-astro-cid-m462zeco>
+                See full scope and pricing <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="included__aside" data-astro-cid-m462zeco>
+            <article class="pricing-card" aria-labelledby="pricing-card-title" data-astro-cid-5mb67dfd>
+              <header class="pricing-card__header" data-astro-cid-5mb67dfd>
+                <p class="pricing-card__eyebrow" data-astro-cid-5mb67dfd>Fixed-fee service</p>
+                <h3 id="pricing-card-title" class="pricing-card__title" data-astro-cid-5mb67dfd="true">
+                  Attorney Demand Letter
+                </h3>
+                <p class="pricing-card__price" data-astro-cid-5mb67dfd>
+                  <span class="pricing-card__amount" data-astro-cid-5mb67dfd>{site.priceLabel}</span>
+                  <span class="pricing-card__label" data-astro-cid-5mb67dfd>Flat fee</span>
+                </p>
+                <p class="pricing-card__note" data-astro-cid-5mb67dfd>
+                  A fixed fee for one attorney-prepared demand letter. No hourly billing.
+                </p>
+              </header>
+              <div class="pricing-card__body" data-astro-cid-5mb67dfd>
+                <p class="pricing-card__list-title" data-astro-cid-5mb67dfd>Core service scope</p>
+                <ul class="pricing-card__list" role="list" data-astro-cid-5mb67dfd>
+                  <li data-astro-cid-5mb67dfd>
+                    <span class="pricing-card__check" data-astro-cid-5mb67dfd>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                      </svg>
+                    </span>
+                    <span data-astro-cid-5mb67dfd>One attorney-prepared demand letter</span>
+                  </li><li data-astro-cid-5mb67dfd>
+                    <span class="pricing-card__check" data-astro-cid-5mb67dfd>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                      </svg>
+                    </span>
+                    <span data-astro-cid-5mb67dfd>Individualized review of your dispute</span>
+                  </li><li data-astro-cid-5mb67dfd>
+                    <span class="pricing-card__check" data-astro-cid-5mb67dfd>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                      </svg>
+                    </span>
+                    <span data-astro-cid-5mb67dfd>Professional {site.firm.shortName} letterhead</span>
+                  </li><li data-astro-cid-5mb67dfd>
+                    <span class="pricing-card__check" data-astro-cid-5mb67dfd>
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+                      </svg>
+                    </span>
+                    <span data-astro-cid-5mb67dfd>Clear statement of your requested resolution</span>
+                  </li>
+                </ul>
+                <p class="pricing-card__payment" data-astro-cid-5mb67dfd>
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3">
+                    </path><path d="M12 14.5v2.5"></path>
+                  </svg>
+                  <span data-astro-cid-5mb67dfd>Secure Payment Following Case Acceptance</span>
+                </p>
+                <a href="/get-started/" class="btn btn--lg pricing-card__cta" data-astro-cid-5mb67dfd>
+                  Start Your Demand Letter Request
+                </a>
+                <ul class="pricing-card__fine" role="list" data-astro-cid-5mb67dfd>
+                  <li data-astro-cid-5mb67dfd>No payment is required to submit a request.</li>
+                  <li data-astro-cid-5mb67dfd>Suitability is reviewed before any payment is requested.</li>
+                  <li data-astro-cid-5mb67dfd>Representation is subject to a signed engagement agreement.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section process section--navy" id="process" aria-labelledby="process-title" data-astro-cid-d4btco7d>
+      <div class="container" data-astro-cid-d4btco7d>
+        <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+          <p class="eyebrow" data-astro-cid-ytvomcwp>How It Works</p>
+          <h2 id="process-title" data-astro-cid-ytvomcwp="true">A clear, four-step process</h2>
+          <div class="lead" data-astro-cid-ytvomcwp>
+            Every request is reviewed by the attorney before any payment is requested, so you know where you stand from
+            the start.
+          </div>
+        </div>
+        <ol class="steps reveal" role="list" data-astro-cid-d4btco7d>
+          <li class="step" data-astro-cid-d4btco7d>
+            <div class="step__top" data-astro-cid-d4btco7d>
+              <span class="step__icon" data-astro-cid-d4btco7d>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="5" y="4.5" width="14" height="16.5" rx="1.5"></rect><path d="M9 4.5V3h6v1.5"></path><path
+                    d="M8.5 10h7M8.5 13.5h7M8.5 17h4"
+                  >
+                  </path>
+                </svg>
+              </span>
+              <span class="step__number" aria-hidden="true" data-astro-cid-d4btco7d>01</span>
+            </div>
+            <p class="step__label" data-astro-cid-d4btco7d>Step 1</p>
+            <h3 data-astro-cid-d4btco7d>Tell Us About Your Dispute</h3>
+            <p class="step__text" data-astro-cid-d4btco7d>
+              Complete a short online intake describing the dispute, the opposing party and the resolution you want.
+            </p>
+          </li><li class="step" data-astro-cid-d4btco7d>
+            <div class="step__top" data-astro-cid-d4btco7d>
+              <span class="step__icon" data-astro-cid-d4btco7d>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="11" cy="11" r="6.5"></circle><path d="m20 20-4.4-4.4"></path>
+                </svg>
+              </span>
+              <span class="step__number" aria-hidden="true" data-astro-cid-d4btco7d>02</span>
+            </div>
+            <p class="step__label" data-astro-cid-d4btco7d>Step 2</p>
+            <h3 data-astro-cid-d4btco7d>Attorney Reviews the Matter</h3>
+            <p class="step__text" data-astro-cid-d4btco7d>
+              {site.firm.name} reviews your information to determine whether the matter is suitable for the {
+                site.priceLabel
+              } fixed-fee service.
+            </p>
+          </li><li class="step step--payment" data-astro-cid-d4btco7d>
+            <div class="step__top" data-astro-cid-d4btco7d>
+              <span class="step__icon" data-astro-cid-d4btco7d>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3">
+                  </path><path d="M12 14.5v2.5"></path>
+                </svg>
+              </span>
+              <span class="step__number" aria-hidden="true" data-astro-cid-d4btco7d>03</span>
+            </div>
+            <p class="step__label" data-astro-cid-d4btco7d>Step 3</p>
+            <h3 data-astro-cid-d4btco7d>Engagement and Payment</h3>
+            <p class="step__text" data-astro-cid-d4btco7d>
+              If your matter is accepted, you receive the engagement terms and complete secure payment of the {
+                site.priceLabel
+              } fee.
+            </p>
+            <p class="step__badge" data-astro-cid-d4btco7d>
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3">
+                </path><path d="M12 14.5v2.5"></path>
+              </svg>
+              Only after acceptance
+            </p>
+          </li><li class="step" data-astro-cid-d4btco7d>
+            <div class="step__top" data-astro-cid-d4btco7d>
+              <span class="step__icon" data-astro-cid-d4btco7d>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4z"></path><path d="m14.5 5.5 3 3"></path>
+                </svg>
+              </span>
+              <span class="step__number" aria-hidden="true" data-astro-cid-d4btco7d>04</span>
+            </div>
+            <p class="step__label" data-astro-cid-d4btco7d>Step 4</p>
+            <h3 data-astro-cid-d4btco7d>Preparation of Demand Letter</h3>
+            <p class="step__text" data-astro-cid-d4btco7d>
+              The attorney prepares an individualized demand letter addressing the relevant facts, your legal position
+              where appropriate and your requested resolution.
+            </p>
+          </li>
+        </ol>
+        <div class="process__cta" data-astro-cid-d4btco7d>
+          <a href="/get-started/" class="btn btn--accent btn--lg" data-astro-cid-d4btco7d>
+            Start Your Demand Letter Request <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+          <p data-astro-cid-d4btco7d>
+            No payment is required to submit a request. Suitability is reviewed before any payment is requested.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="why-us" aria-labelledby="why-us-title" data-astro-cid-zb3wasy7>
+      <div class="container choose" data-astro-cid-zb3wasy7>
+        <figure class="choose__portrait" data-astro-cid-zb3wasy7>
+          <div class="choose__photo" aria-hidden="true" data-astro-cid-zb3wasy7>
+            <span data-astro-cid-zb3wasy7>WR</span>
+          </div>
+          <figcaption data-astro-cid-zb3wasy7>
+            <span class="choose__name" data-astro-cid-zb3wasy7>{site.attorney.name}</span>
+            <span class="choose__role" data-astro-cid-zb3wasy7>Attorney, {site.firm.name}</span>
+          </figcaption>
+        </figure>
+        <div class="choose__copy" data-astro-cid-zb3wasy7>
+          <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+            <p class="eyebrow" data-astro-cid-ytvomcwp>Why {site.brand}</p>
+            <h2 id="why-us-title" data-astro-cid-ytvomcwp="true">
+              Work directly with attorney {site.attorney.name}
+            </h2>
+            <div class="lead" data-astro-cid-ytvomcwp>
+              This demand letter service is provided by {site.firm.legalName}. If your matter is accepted, your letter
+              is handled by an attorney from start to finish, with one goal: to present your position clearly,
+              professionally and persuasively.
+            </div>
+          </div>
+          <ul class="reasons reveal" role="list" data-astro-cid-zb3wasy7>
+            <li class="reason" data-astro-cid-zb3wasy7>
+              <span class="reason__icon" data-astro-cid-zb3wasy7>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="8" r="4"></circle><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"></path>
+                </svg>
+              </span>
+              <div data-astro-cid-zb3wasy7>
+                <h3 data-astro-cid-zb3wasy7>Direct attorney involvement</h3>
+                <p data-astro-cid-zb3wasy7>
+                  Your matter is reviewed and your letter is prepared by attorney {site.attorney.name}. It is not
+                  outsourced or generated from a generic form.
+                </p>
+              </div>
+            </li><li class="reason" data-astro-cid-zb3wasy7>
+              <span class="reason__icon" data-astro-cid-zb3wasy7>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M12 4v16M7 20h10M5 7h14"></path><path d="m5 7-2.5 6a2.5 2.5 0 0 0 5 0z"></path><path
+                    d="m19 7-2.5 6a2.5 2.5 0 0 0 5 0z"
+                  >
+                  </path>
+                </svg>
+              </span>
+              <div data-astro-cid-zb3wasy7>
+                <h3 data-astro-cid-zb3wasy7>Focused on Chicago and Illinois</h3>
+                <p data-astro-cid-zb3wasy7>
+                  This service is focused on disputes involving Chicago, Cook County and the rest of Illinois, handled
+                  by an Illinois-licensed attorney.
+                </p>
+              </div>
+            </li><li class="reason" data-astro-cid-zb3wasy7>
+              <span class="reason__icon" data-astro-cid-zb3wasy7>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M6 3h9l3 3v15l-2.5-1.5L13 21l-2.5-1.5L8 21l-2-1.5V3z"></path><path d="M9 8h6M9 12h6M9 16h3">
+                  </path>
+                </svg>
+              </span>
+              <div data-astro-cid-zb3wasy7>
+                <h3 data-astro-cid-zb3wasy7>Transparent flat-fee pricing</h3>
+                <p data-astro-cid-zb3wasy7>
+                  One {site.priceLabel} fixed fee for a clearly defined service. Any additional work is discussed and agreed
+                  in advance.
+                </p>
+              </div>
+            </li><li class="reason" data-astro-cid-zb3wasy7>
+              <span class="reason__icon" data-astro-cid-zb3wasy7>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 5h16v11H9l-5 4z"></path><path d="M8 9.5h8M8 12.5h5"></path>
+                </svg>
+              </span>
+              <div data-astro-cid-zb3wasy7>
+                <h3 data-astro-cid-zb3wasy7>Clear, professional communication</h3>
+                <p data-astro-cid-zb3wasy7>
+                  You will know whether your matter is accepted, what the service includes and what the letter asks for
+                  before you pay.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="btn-row choose__actions" data-astro-cid-zb3wasy7>
+            <a href="/get-started/" class="btn btn--lg" data-astro-cid-zb3wasy7>Get Started — {site.priceLabel}</a>
+            <a href="/about/#attorney" class="choose__link" data-astro-cid-zb3wasy7>
+              About the attorney <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section--stone" id="faq" aria-labelledby="faq-title" data-astro-cid-j7pv25f6>
+      <div class="container faq-layout" data-astro-cid-j7pv25f6>
+        <div class="faq-layout__intro" data-astro-cid-j7pv25f6>
+          <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+            <p class="eyebrow" data-astro-cid-ytvomcwp>Questions</p>
+            <h2 id="faq-title" data-astro-cid-ytvomcwp="true">Frequently asked questions</h2>
+            <div class="lead" data-astro-cid-ytvomcwp>
+              Straight answers about demand letters and how the flat-fee service works.
+            </div>
+          </div>
+          <p class="faq-layout__more" data-astro-cid-j7pv25f6>
+            <a href="/faq/" data-astro-cid-j7pv25f6>View all questions</a>
+            <span aria-hidden="true" data-astro-cid-j7pv25f6>·</span>
+            <a href="#contact" data-astro-cid-j7pv25f6>Ask us directly</a>
+          </p>
+        </div>
+        <div class="faq" data-faq data-astro-cid-z65bj42f>
+          <div class="faq__list" data-astro-cid-z65bj42f>
+            <details class="faq__item" id="faq-what-is-a-demand-letter" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>What is a demand letter?</span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>
+                  A demand letter is a formal written request sent to a person or business you are in a dispute with. It
+                  explains the relevant facts, states your position and asks for a specific resolution, such as payment,
+                  a refund, a repair or performance under an agreement, usually by a stated date.
+                </p>
+                <p data-astro-cid-z65bj42f>
+                  When a demand letter is prepared by an attorney and issued on law firm letterhead, it shows the other
+                  party that you are taking the matter seriously and have sought legal counsel.
+                </p>
+              </div>
+            </details><details class="faq__item" id="faq-cost" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>How much does a demand letter cost?</span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>
+                  The fee is a flat {site.priceLabel} for one attorney-prepared demand letter in a matter that has been reviewed
+                  and accepted for this service. There is no hourly billing for the standard service.
+                </p>
+                <p data-astro-cid-z65bj42f>
+                  There is no charge to submit a request. Payment is requested only after your matter has been reviewed,
+                  accepted and you have received the engagement terms. Any work outside the standard service is quoted
+                  separately and only undertaken by agreement.
+                </p>
+                <p class="faq__links" data-astro-cid-z65bj42f>
+                  <a href="/pricing/" data-astro-cid-z65bj42f>
+                    See pricing details <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12h14M13 6l6 6-6 6"></path>
+                    </svg>
+                  </a>
+                </p>
+              </div>
+            </details><details class="faq__item" id="faq-whats-included" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>What is included in the {site.priceLabel} fee?</span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>The standard service includes:</p>
+                <ul class="faq__bullets" data-astro-cid-z65bj42f>
+                  <li data-astro-cid-z65bj42f>One attorney-prepared demand letter</li><li data-astro-cid-z65bj42f>
+                    Individualized review of your dispute
+                  </li><li data-astro-cid-z65bj42f>Preparation on professional {site.firm.shortName} letterhead</li><li
+                    data-astro-cid-z65bj42f
+                  >
+                    A clear statement of your requested resolution
+                  </li>
+                </ul>
+                <p data-astro-cid-z65bj42f>
+                  The exact scope of the representation is set out in the engagement agreement you sign. Litigation,
+                  settlement negotiations, additional letters and extensive investigation are not included and may
+                  require a separate engagement.
+                </p>
+                <p class="faq__links" data-astro-cid-z65bj42f>
+                  <a href="/pricing/#scope" data-astro-cid-z65bj42f>
+                    Compare the standard service and additional work <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12h14M13 6l6 6-6 6"></path>
+                    </svg>
+                  </a>
+                </p>
+              </div>
+            </details><details class="faq__item" id="faq-avoid-a-lawsuit" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>Can a demand letter help avoid a lawsuit?</span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>
+                  It may. A demand letter gives the other party a formal opportunity to resolve the dispute before
+                  anyone goes to court, and some disputes are resolved at this stage.
+                </p>
+                <p data-astro-cid-z65bj42f>
+                  However, no one can guarantee how the other party will respond. A demand letter does not prevent
+                  either side from filing a lawsuit, and it is not a substitute for legal action if legal action becomes
+                  necessary.
+                </p>
+              </div>
+            </details><details class="faq__item" id="faq-qualifying-disputes" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>What types of disputes qualify?</span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>
+                  {site.firm.name} considers demand letters for a range of civil disputes, for example unpaid debts, breach
+                  of contract, landlord-tenant and property disputes, consumer complaints, business and contractor disputes,
+                  and certain employment-related and insurance or reimbursement matters.
+                </p>
+                <p data-astro-cid-z65bj42f>
+                  These are examples only. Every matter is subject to attorney assessment, and criminal defense,
+                  contested litigation and specialized claims are not included in the {site.priceLabel} fee.
+                </p>
+                <p class="faq__links" data-astro-cid-z65bj42f>
+                  <a href="/disputes/" data-astro-cid-z65bj42f>
+                    View types of disputes <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M5 12h14M13 6l6 6-6 6"></path>
+                    </svg>
+                  </a>
+                </p>
+              </div>
+            </details><details class="faq__item" id="faq-court-proceedings" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>
+                  Does the {site.priceLabel} fee cover court proceedings?
+                </span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>
+                  No. The {site.priceLabel} fee covers one demand letter. It does not include filing or defending a lawsuit,
+                  small claims representation, court appearances, settlement negotiations or other litigation work.
+                </p>
+                <p data-astro-cid-z65bj42f>
+                  If your matter later requires additional work, the scope and fees would be discussed with you and set
+                  out in a separate engagement agreement before any further work begins.
+                </p>
+              </div>
+            </details><details class="faq__item" id="faq-attorney-client-relationship" data-astro-cid-z65bj42f>
+              <summary class="faq__question" data-astro-cid-z65bj42f>
+                <span class="faq__q" data-astro-cid-z65bj42f>
+                  Does submitting the form create an attorney-client relationship?
+                </span>
+                <span class="faq__marker" aria-hidden="true" data-astro-cid-z65bj42f></span>
+              </summary>
+              <div class="faq__answer" data-astro-cid-z65bj42f>
+                <p data-astro-cid-z65bj42f>
+                  No. Submitting the form, calling or emailing the firm does not create an attorney-client relationship.
+                  A relationship is formed only if your matter is accepted, a conflict check is completed and you sign
+                  an engagement agreement.
+                </p>
+                <p data-astro-cid-z65bj42f>
+                  Until then, {site.firm.name} does not represent you. Please do not send confidential or highly sensitive
+                  information until you are asked to, and do not delay taking action on any legal deadline.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section--navy cta-band" aria-labelledby="cta-band-title" data-astro-cid-kokrr3jq>
+      <div class="container cta-band__inner" data-astro-cid-kokrr3jq>
+        <div class="cta-band__copy" data-astro-cid-kokrr3jq>
+          <p class="eyebrow" data-astro-cid-kokrr3jq>{site.priceLabel} flat fee</p>
+          <h2 id="cta-band-title" data-astro-cid-kokrr3jq>Start Your Demand Letter Request</h2>
+          <p class="lead" data-astro-cid-kokrr3jq>
+            Tell us about your dispute. The attorney will review whether your matter is suitable for the {
+              site.priceLabel
+            } fixed-fee service before any payment is requested.
+          </p>
+        </div>
+        <div class="cta-band__actions" data-astro-cid-kokrr3jq>
+          <div class="btn-row" data-astro-cid-kokrr3jq>
+            <a href="/get-started/" class="btn btn--accent btn--lg" data-astro-cid-kokrr3jq>
+              Start Your Demand Letter Request <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--outline btn--lg" data-astro-cid-kokrr3jq>Discuss Your Situation</a>
+          </div>
+          <ul class="cta-band__assurances" role="list" data-astro-cid-kokrr3jq>
+            <li data-astro-cid-kokrr3jq>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+              </svg> No payment is required to submit a request.
+            </li>
+            <li data-astro-cid-kokrr3jq>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3">
+                </path><path d="M12 14.5v2.5"></path>
+              </svg> Secure Payment Following Case Acceptance
+            </li>
+          </ul>
+          <p class="cta-band__phone" data-astro-cid-kokrr3jq>
+            Prefer to talk first? Call <a href={site.phoneHref} data-astro-cid-kokrr3jq>{site.phone}</a>
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact" aria-labelledby="contact-title" data-astro-cid-joh4gybl>
+      <div class="container" data-astro-cid-joh4gybl>
+        <div class="contact__head" data-astro-cid-joh4gybl>
+          <div class="section-heading section-heading--start" data-astro-cid-ytvomcwp>
+            <p class="eyebrow" data-astro-cid-ytvomcwp>Contact</p>
+            <h2 id="contact-title" data-astro-cid-ytvomcwp="true">Discuss your situation</h2>
+            <div class="lead" data-astro-cid-ytvomcwp>
+              Not sure whether a demand letter is right for your dispute? Call or email the firm with a brief
+              description of what happened.
+            </div>
+          </div>
+          <a href="/get-started/" class="btn btn--lg" data-astro-cid-joh4gybl>Get Started — {site.priceLabel}</a>
+        </div>
+        <ul class="contact-options" role="list" data-astro-cid-a22vb3sl>
+          <li class="contact-option" data-astro-cid-a22vb3sl>
+            <span class="contact-option__icon" data-astro-cid-a22vb3sl>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"
+                >
+                </path>
+              </svg>
+            </span>
+            <span class="contact-option__label" data-astro-cid-a22vb3sl>Call</span>
+            <a class="contact-option__value" href={site.phoneHref} data-astro-cid-a22vb3sl>{site.phone}</a>
+          </li><li class="contact-option" data-astro-cid-a22vb3sl>
+            <span class="contact-option__icon" data-astro-cid-a22vb3sl>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="1.5"></rect><path d="m3.5 6 8.5 7 8.5-7"></path>
+              </svg>
+            </span>
+            <span class="contact-option__label" data-astro-cid-a22vb3sl>Email</span>
+            <a class="contact-option__value" href={`mailto:${site.email}`} data-astro-cid-a22vb3sl>{site.email}</a>
+          </li><li class="contact-option" data-astro-cid-a22vb3sl>
+            <span class="contact-option__icon" data-astro-cid-a22vb3sl>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"></path><circle
+                  cx="12"
+                  cy="10"
+                  r="2.3"
+                >
+                </circle>
+              </svg>
+            </span>
+            <span class="contact-option__label" data-astro-cid-a22vb3sl>Office</span>
+            <a
+              class="contact-option__value"
+              href={site.office.mapsUrl}
+              target="_blank"
+              rel="noopener"
+              data-astro-cid-a22vb3sl
+            >
+              {site.office.full}
+              <span class="visually-hidden" data-astro-cid-a22vb3sl>(opens Google Maps in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+        <p class="contact__note" data-astro-cid-joh4gybl>
+          Please do not send confidential information until an attorney-client relationship has been established.
+        </p>
+      </div>
+    </section>
+  </main>
+</Base>

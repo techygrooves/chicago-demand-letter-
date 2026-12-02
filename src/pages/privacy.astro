@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="Privacy Policy | Chicago Demand Letter"
+  description="How the Chicago Demand Letter website collects, uses and protects the information you submit, including intake form data, browser storage and server logs."
+  path="/privacy/"
+  css={['base.css', 'page-0374be07.css']}
+>
+  <main id="main" tabindex="-1" data-astro-cid-37fxchfa>
+    <section class="page-hero" aria-labelledby="page-title" data-astro-cid-s5hxusys>
+      <div class="container" data-astro-cid-s5hxusys>
+        <h1 id="page-title" data-astro-cid-s5hxusys>Privacy Policy</h1>
+        <div class="lead" data-astro-cid-s5hxusys></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="prose">
+          <p>
+            This policy explains how the {site.brand} website handles information. For information about the firm generally,
+            visit <a href={site.firm.website}>{site.firm.website.replace(/^https?:\/\//, '')}</a>.
+          </p>
+          <h2>Information you provide</h2>
+          <p>
+            If you submit a request, you provide your name, email address, phone number, the state where the dispute
+            arose, and information about your dispute and the other party. We use this information to review your
+            inquiry, run a conflict check and contact you about your request. Please do not submit Social Security
+            numbers, financial account or card numbers, passwords, medical records or other highly sensitive information
+            through the form.
+          </p>
+          <h2>Information stored in your browser</h2>
+          <p>
+            While you complete the request form, your answers are kept temporarily in your browser’s session storage so
+            they are not lost if the page reloads. This copy stays on your device, is removed when you close the browser
+            tab, and is cleared after a successful submission.
+          </p>
+          <h2>Cookies and analytics</h2>
+          <p>
+            This website does not set its own cookies and does not use analytics or advertising trackers. Our web
+            hosting provider may keep standard server logs, such as IP addresses and pages requested, for security and
+            operation of the site.
+          </p>
+          <h2>How information is shared</h2>
+          <p>
+            We do not sell personal information. Information you submit is used by {site.firm.name} to evaluate and respond
+            to your inquiry. Request form submissions are delivered to the firm through Formspree, a third-party form-processing
+            service, and may also be processed by the provider that hosts this website.
+          </p>
+          <h2>Confidentiality</h2>
+          <p>
+            Submitting information through this website does not create an attorney-client relationship. Information
+            sent before a relationship is formed may not be protected in the same way as communications with a client.
+          </p>
+          <h2>Contact</h2>
+          <p>
+            Questions about this policy can be sent to <a href={`mailto:${site.email}`}>{site.email}</a> or {
+              site.firm.legalName
+            },
+            {site.office.full}.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>

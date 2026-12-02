@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="Terms of Use | Chicago Demand Letter"
+  description="Terms governing use of the Chicago Demand Letter website, including inquiries, fees, representation, jurisdiction and the absence of any guaranteed result."
+  path="/terms/"
+  css={['base.css', 'page-0374be07.css']}
+>
+  <main id="main" tabindex="-1" data-astro-cid-37fxchfa>
+    <section class="page-hero" aria-labelledby="page-title" data-astro-cid-s5hxusys>
+      <div class="container" data-astro-cid-s5hxusys>
+        <h1 id="page-title" data-astro-cid-s5hxusys>Terms of Use</h1>
+        <div class="lead" data-astro-cid-s5hxusys></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="prose">
+          <p>By using this website you agree to these terms.</p>
+          <h2>Information only</h2>
+          <p>
+            Content on this website is general information about {site.firm.name}’s demand letter service. It is not
+            legal advice, and it may not reflect the most current legal developments.
+          </p>
+          <h2>Inquiries and representation</h2>
+          <p>
+            Submitting a request is an inquiry only. It is not an engagement agreement and does not create an
+            attorney-client relationship. {site.firm.name} may decline any matter. Representation begins only after acceptance,
+            a conflict check and a signed engagement agreement, which governs the scope of the representation.
+          </p>
+          <h2>Fees</h2>
+          <p>
+            The {site.priceLabel} fee applies to one attorney-prepared demand letter in a matter accepted for this service.
+            No payment is required to submit a request. Work outside the standard service, including litigation, is not included
+            and requires a separate agreement.
+          </p>
+          <h2>No guarantee</h2>
+          <p>
+            {site.firm.name} does not guarantee any particular result. Sending a demand letter does not stop or extend any
+            statute of limitations or other legal deadline.
+          </p>
+          <h2>Jurisdiction</h2>
+          <p>
+            {site.brand} is a service of {site.firm.legalName}. This service is not available for every matter or in
+            every jurisdiction. These terms are governed by the laws of the State of Illinois.
+          </p>
+          <h2>Contact</h2>
+          <p>
+            Questions about these terms can be sent to <a href={`mailto:${site.email}`}>{site.email}</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
