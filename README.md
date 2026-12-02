@@ -46,7 +46,7 @@ editing.
 2. **Fill in placeholders** in `src/config/site.ts`: office street address, city and ZIP, email, firm website.
    `npm run check:launch` lists anything still missing.
 3. **Create a Formspree form** for this site and set `intake.provider: 'formspree'` and `intake.endpoint`. Then send a
-   test request and confirm it arrives. Until then the form sends nothing and offers "email / call us" instead.
+   test request and confirm it arrives. Until then the form sends nothing and offers "email us" instead.
 4. **Confirm the domain** (`site.url` in `site.ts` and `site` in `astro.config.mjs`, currently
    `https://www.georgiademandletter.com`).
 5. **Attorney review.** Mr. Reynolds should read every page, including the adapted biography on the About page and
